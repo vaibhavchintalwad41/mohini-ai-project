@@ -1,0 +1,40 @@
+Good morning everyone,
+
+Today I’m presenting my project, **MOHINI AI**, which is a Java-based desktop AI assistant designed to go beyond simple chatting and actually help users learn, think, and perform real tasks.
+
+So first, what exactly is MOHINI AI?
+
+MOHINI AI is an intelligent personal assistant that not only answers questions but also understands what the user wants to do. For example, if a user asks to set a reminder, create a to-do list, generate a roadmap, or even draw a flowchart, MOHINI AI can actually perform those actions instead of just explaining them.
+
+Now let me explain how it works in a simple way.
+
+The first part is the “Brain” of the system.
+MOHINI AI connects to powerful AI models through an API called OpenRouter. When a user sends a message, the app sends it to the AI along with a system prompt, and then receives an intelligent response.
+
+The second part is the “Director,” which is the Intent Detector.
+This is a very important component. It checks whether the AI response is just text or if it contains an action. For example, if the user says “create a reminder,” the system detects that intent and triggers the corresponding feature in the application.
+
+The third part is the “Canvas,” which is the user interface.
+The UI is built using Java Swing and FlatLaf to make it modern and user-friendly. It handles chat display, buttons, and even renders diagrams like flowcharts and concept maps.
+
+Next is the “Voice” system.
+MOHINI AI can speak responses using Windows Text-to-Speech. It uses PowerShell in the background to convert text into natural voice output.
+
+Then comes the “Memory.”
+Instead of using complex databases, MOHINI AI stores all user data like chats, notes, and reminders in JSON files locally. This ensures privacy and makes the system lightweight and fast.
+
+Now let’s talk about the technologies used.
+
+The entire system is built using Java.
+Maven is used to manage dependencies and build the project.
+JSON is used for communication and data storage.
+OpenRouter API connects the app to advanced AI models.
+And Java Swing with FlatLaf is used to create the graphical interface.
+
+Finally, the build process is very simple.
+All the code is written in the source folder, Maven compiles it, and the final output is a single JAR file. The user can just double-click it to run the application.
+
+In conclusion, MOHINI AI is not just a chatbot.
+It is a complete AI-powered assistant that combines learning, productivity, visualization, and intelligent task execution into one platform.
+
+Thank you.
